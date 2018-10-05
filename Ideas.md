@@ -7,7 +7,8 @@ Techno utilisé :
 - Programmation en ReasonML
 
 Features :
-- [x] Combat groupe vs groupe (In Progress)
+- [x] Combat groupe vs groupe text-based (In Progress)
+- [ ] Combat avec une interface graphics
 - [ ] Gestion des héros
 - [ ] Time based ressources
 - [ ] Equipement
@@ -18,7 +19,14 @@ Idées :
 
 # Data / Rules :
 ## Combat groupe vs groupe
-Les héros et créatures possédent des statistiques
+Il nous faudra :
+- Hero/Monster
+- Régle du combat (sans skill)
+  - Ordre des combattants
+  - Choix de la cible
+- Gestion des skills
+
+Les héros et créatures possédant des statistiques
 ```json
 {
     "name" : "Mad Corpse Eater",
