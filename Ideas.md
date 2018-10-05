@@ -56,5 +56,6 @@ Les héros et créatures possédant des statistiques
 # Core :
 # Graphics / UI :
 - [ ] Ecran principal 
+![](https://raw.githubusercontent.com/LeapInSoft/monster-bashing/screenshots/0-home.jpg)
 ## Combat groupe vs groupe
 Création d'un battleground en html / css
