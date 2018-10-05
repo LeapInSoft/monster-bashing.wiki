@@ -3,11 +3,14 @@
 Je vais prendre comme base le jeux Idle Heroes ou le but est de collectionner des héros pour prendre part à des combats.
 
 Features :
-- Combat groupe vs groupe
+- [] Combat groupe vs groupe (In Progress)
+- [] Gestion des héros
+- [] Time based ressources
+- [] Equipement
 
 Idées :
-- Génération aléatoire des créatures
-- Génération aléatoire de donjon (?!)
+- [] Génération aléatoire des créatures
+- [] Génération aléatoire de donjon (?!)
 
 # Data / Rules :
 Les héros et créatures possédent des statistiques
