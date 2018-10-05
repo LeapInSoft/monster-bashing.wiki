@@ -1,5 +1,39 @@
 **Goal** : Idle RPG Game 
 
+Je vais prendre comme base le jeux Idle Heroes ou le but est de collectionner des héros pour prendre part à des combats.
+
+Features :
+- Combat groupe vs groupe
+
+Idées :
+- Génération aléatoire des créatures
+- Génération aléatoire de donjon (?!)
+
+# Data / Rules :
+Les héros et créatures possédent des statistiques
+`{
+    "name" : "Mad Corpse Eater",
+    "faction" : "red",
+    "star" : 1,
+    "class" : "Assassin",
+    "hp" : 975,
+    "attack" : 270,
+    "armor" : 230,
+    "speed" : 236,
+    "skills" : [
+        "Deals (100% of attak) damage to the target of basic attacks, bleeds the target and continuosly deals (50% of attack) damage each round for 2 rounds"
+    ],
+    "skill-damage" : 0,
+    "hit" : 0,
+    "dodge": 0,
+    "crit" : 0,
+    "crit-damage" : 0,
+    "armor-break": 0,
+    "control-immune" : 0,
+    "reduce-damage" : 0,
+    "true-damage" : 0
+
+}`
+
 # Core :
-# Data :
 # Graphics :
