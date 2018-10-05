@@ -1,6 +1,6 @@
 **Goal** : Idle RPG Game 
 
-Je vais prendre comme base le jeux Idle Heroes ou le but est de collectionner des héros pour prendre part à des combats.
+Je vais prendre comme base le jeux Idle Heroes ou le but est de *collectionner des héros* pour prendre part à des combats.
 
 Techno utilisé :
 - Graphique / UI en Html et Css
