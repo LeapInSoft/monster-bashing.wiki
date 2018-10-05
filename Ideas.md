@@ -11,7 +11,7 @@ Idées :
 
 # Data / Rules :
 Les héros et créatures possédent des statistiques
-`{
+```{
     "name" : "Mad Corpse Eater",
     "faction" : "red",
     "star" : 1,
@@ -33,7 +33,7 @@ Les héros et créatures possédent des statistiques
     "reduce-damage" : 0,
     "true-damage" : 0
 
-}`
+}```
 
 # Core :
 # Graphics :
