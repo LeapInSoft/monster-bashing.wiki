@@ -1,5 +1,5 @@
 
-Pokemon style battle html/css : h
+Pokemon style battle html/css :  
 https://codepen.io/punkydrewster713/post/turn-based-battles-in-the-danger-crew
 
 Hidde scroll bar : 
