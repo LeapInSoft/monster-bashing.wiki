@@ -2,6 +2,10 @@
 
 Je vais prendre comme base le jeux Idle Heroes ou le but est de collectionner des héros pour prendre part à des combats.
 
+Techno utilisé :
+- Graphique / UI en Html et Css
+- Programmation en ReasonML
+
 Features :
 - [x] Combat groupe vs groupe (In Progress)
 - [ ] Gestion des héros
@@ -13,6 +17,7 @@ Idées :
 - [ ] Génération aléatoire de donjon (?!)
 
 # Data / Rules :
+## Combat groupe vs groupe
 Les héros et créatures possédent des statistiques
 ```json
 {
@@ -42,3 +47,5 @@ Les héros et créatures possédent des statistiques
 
 # Core :
 # Graphics :
+## Combat groupe vs groupe
+Création d'un battleground en html / css
