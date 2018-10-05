@@ -54,6 +54,7 @@ Les héros et créatures possédant des statistiques
 ```
 
 # Core :
-# Graphics :
+# Graphics / UI :
+- [ ] Ecran principal 
 ## Combat groupe vs groupe
 Création d'un battleground en html / css
