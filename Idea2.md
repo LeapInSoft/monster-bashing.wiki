@@ -9,5 +9,11 @@ Comment trouver skills et héros ?
 Les héros sont recrutable dans une taverne 
  - la tarverne peut avoir un level pour la qualité des héros
 
+```{ts}
+type hero = {
+  name: string
+}
+```
+
 Skills
  - Famille de skills (3) 
