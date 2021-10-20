@@ -11,7 +11,8 @@ Les héros sont recrutable dans une taverne
 
 ```{ts}
 type hero = {
-  name: string
+  name: string;
+  
 }
 ```
 
